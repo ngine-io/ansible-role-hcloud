@@ -8,6 +8,12 @@ Manages compute resources on [Hetzner Cloud](https://www.hetzner.com/cloud).
 
 See `requirements.txt` for python library dependencies.
 
+On an ansible-core controller, install the Hetzner Cloud collection:
+
+```sh
+ansible-galaxy collection install hetzner.hcloud
+```
+
 ## Examples
 
 ### Inventory
